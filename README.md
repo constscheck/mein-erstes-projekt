@@ -11,3 +11,7 @@ Ein kleines Demo-Projekt zum Lernen von Git und GitHub.
 1. Repository klonen
 2. Änderungen vornehmen
 3. Pull Request öffnen
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
